@@ -3,7 +3,7 @@ import requests
 import pandas as pd
 from datetime import date, timedelta
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://kioscoapp-production-3f4a6e33.up.railway.app"
 
 st.title("🏪 KioscoApp")
 
